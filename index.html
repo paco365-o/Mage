@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Mage</title>
+	<link rel="stylesheet" href="Mage.css">
+
+</head>
+<body>
+
+
+
+<div class="top_bar">
+
+<div class="topleft_bar">
+	<p style="border: 5px solid red;">---life bar---</p>
+	<p style="border: 5px solid purple;">---mana bar---</p>
+</div>
+	
+<div class="topcenter_bar">
+
+	<div style="display: grid; grid-template-columns: auto auto auto auto auto; height: 80%; place-items: center;">
+	<button onclick="ButtonLink('Main.html', '100%')">Main</button>
+	<button onclick="ButtonLink('Inventory.html', '750px')">Inventory</button>
+	<button onclick="ButtonLink('Map.html', '1500px')">Map</button>
+	<button onclick="ButtonLink('Village.html', '1000px')">Village</button>
+	<button onclick="ButtonLink('Spells.html', '100%')">Spells</button>
+	</div>
+
+	<div>
+	<p>BARRA</p>
+	</div>
+
+</div>
+
+	
+<div class="topright_bar">
+	<div><button style="height: 25px;">a</button><button style="height: 25px;">a</button></div>
+	<button>Sv/Ld</button>
+	<button>Stats</button>
+	<button>Config</button>
+</div>
+	
+</div>
+
+<div style="padding: 100px; border: 5px solid red;">
+	
+	<iframe id="Iframe" src="Main.html" style="width: 100%"></iframe>
+
+</div>
+
+<script src="Button_Links.js"></script>
+	
+</body>
+</html>

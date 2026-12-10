@@ -1,0 +1,102 @@
+* {
+	image-rendering: pixelated;
+}
+
+.top_bar {
+  border: 1px solid black;
+  background-color: coral;
+  width: 95%;
+  height: 60px;
+  text-align: center;
+  justify-content: center;
+  position: fixed;
+  left: 2.5%;
+}
+
+.topleft_bar {
+	left: 2.5%;
+	background-color: cyan;
+	border: 1px solid black;
+	position: fixed;
+	width: 15%;
+	height: 60px;
+}
+
+.topleft_bar p {
+	margin: 3px;
+	height: 15px;
+}
+
+.topright_bar {
+	right: 2.5%;
+	background-color: cyan;
+	border: 1px solid black;
+	position: fixed;
+	width: 15%;
+	height: 60px;
+	display: grid;
+	grid-template-columns: auto auto auto auto;
+	grid-template-rows: 60px 60px 60px 60px ;
+}
+
+.topright_bar button {
+	margin: 3px;
+	width: 90%; 
+	height: 80%;
+}
+
+.topcenter_bar {
+	background-color: green;
+	border: 1px solid black;
+	position: fixed;
+	width: 60%;
+	height: 50px;
+	left: 50%;
+  	transform: translate(-50%); /* Lo desplaza hacia atrás su propio 50% para centrarlo */
+  	padding: 10px;
+}
+
+.topcenter_bar button {
+	width: 90%;
+	height: 100%;
+}
+
+.container {
+  display: grid;
+  padding: 10px;
+}
+
+.container div {
+  background-color: #f1f1f1;
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+.oculto {
+  display: none;
+}
+
+fieldset {
+	border: 1px solid black;
+}
+
+.map {
+	display: grid;
+  	padding: 10px;
+	background-image: url('Textures/Plains.png'); 
+	width: auto; 
+	height: 1200px; 
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-color: #f1f1f1;
+	grid-template-columns: 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25%;
+	grid-template-rows: 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25% 6.25%;
+}
+
+.map div {
+	background-color: none;
+  	padding: 10px;
+  	text-align: center;
+	border: 1px solid black;
+}

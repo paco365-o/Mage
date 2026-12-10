@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="Mage.css">
+
+</head>
+<body style="text-align: center;">
+
+<p>
+  Traveling to <strong id="LoadingName"></strong>
+</p>
+
+<p>Just wait brochachin</p>
+
+<img src="Textures/Loading_icon.gif" alt="Descripción del GIF">
+	
+<script>
+
+    setInterval(ChangeText, 100);
+
+    function ChangeText() {
+    
+    let TextName = document.getElementById("LoadingName");
+    TextName.textContent = localStorage.getItem("ButtonLinkName")
+
+    }
+
+</script>
+
+</body>
+</html>
