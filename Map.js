@@ -8,7 +8,7 @@ let Island1 = {
   level: ["Level.html","Level.html", "Village.html", "Level.html", "Level.html", "Level.html"],
   type: ["Fight", "Area", "Area", "Fight", "Area" ,"Fight"], 
   islandname: "Plains Island",
-  difficulty: "Pablo"
+  difficulty: "1"
 };
 
 
