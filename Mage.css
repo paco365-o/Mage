@@ -85,6 +85,7 @@ fieldset {
 	display: grid;
   	padding: 10px;
 	background-image: url('Textures/Plains.png'); 
+	background-position: center;
 	width: auto; 
 	height: 1200px; 
 	background-repeat: no-repeat;
